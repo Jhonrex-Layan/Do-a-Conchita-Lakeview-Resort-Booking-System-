@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Residential room">
+<rect width="800" height="450" fill="#efe2d2"/>
+<rect y="330" width="800" height="120" fill="#8a5a3a"/>
+<rect y="326" width="800" height="8" fill="#1d0f08" opacity=".35"/>
+<g><rect x="560" y="70" width="190" height="170" rx="6" fill="#2a170e"/><rect x="530" y="80" width="170" height="150" fill="#bfe3dc"/>
+<path d="M530 190 Q580 165 615 185 T700 175 V230 H530Z" fill="#3b8f7d"/><path d="M530 205 H700 V230 H530Z" fill="#2f7d6b"/>
+<circle cx="660" cy="115" r="16" fill="#f6dc9c"/><rect x="613" y="80" width="4" height="150" fill="#2a170e"/><rect x="530" y="150" width="170" height="4" fill="#2a170e"/></g>
+<path d="M505 60 h30 v200 h-30z" fill="#7a1018" opacity=".92"/><path d="M695 60 h30 v200 h-30z" fill="#7a1018" opacity=".92"/><rect x="90" y="85" width="120" height="80" rx="4" fill="#fff" stroke="#b5693a" stroke-width="8"/><path d="M98 155 L135 115 L160 140 L180 120 L202 155Z" fill="#3b8f7d"/><g><rect x="40" y="240" width="200" height="70" rx="8" fill="#4a2a17"/>
+<rect x="48" y="288" width="184" height="70" rx="10" fill="#f5eee6"/>
+<rect x="48" y="314" width="184" height="50" rx="8" fill="#7a1018"/>
+<rect x="62" y="294" width="70" height="26" rx="10" fill="#fff"/><rect x="148" y="294" width="70" height="26" rx="10" fill="#fff"/>
+<rect x="40" y="356" width="200" height="14" rx="4" fill="#4a2a17"/></g><g><rect x="270" y="240" width="200" height="70" rx="8" fill="#4a2a17"/>
+<rect x="278" y="288" width="184" height="70" rx="10" fill="#f5eee6"/>
+<rect x="278" y="314" width="184" height="50" rx="8" fill="#b5693a"/>
+<rect x="292" y="294" width="70" height="26" rx="10" fill="#fff"/><rect x="378" y="294" width="70" height="26" rx="10" fill="#fff"/>
+<rect x="270" y="356" width="200" height="14" rx="4" fill="#4a2a17"/></g>
+</svg>
